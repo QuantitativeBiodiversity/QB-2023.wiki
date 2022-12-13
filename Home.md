@@ -23,7 +23,7 @@ Dr. John McMullen<br>
 ​
 <p> Dr. Canan Karakoç<br>
 073 Biology Building (office)<br>
-[canankarakoc@gmail.com](mailto:canankarakoc@gmail.com?Subject=Quantitative%20Biodiversity%202021)<br> </p>
+[canankarakoc@gmail.com](mailto:canankarakoc@gmail.com?Subject=Quantitative%20Biodiversity%202021)<br>
 ​
 ### Class meetings
 9:30-12:00 Friday, room 030 in [Lindley Hall (LH)](tinyurl.com/4qpt7hok), March 17 - May 7, 2021
