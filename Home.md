@@ -16,12 +16,12 @@ Dr. Jay T. Lennon<br>
 [lennonj@indiana.edu](mailto:lennonj@indiana.edu?Subject=Quantitative%20Biodiversity%202021)<br>
 ​
 ### Other Instructors
-<p> 
+
 Dr. John McMullen<br>
 073 Biology Building (office)<br>
-[jgmcmull@iu.edu](mailto:jgmcmull@iu.edu?Subject=Quantitative%20Biodiversity%202021)<br> </p>
+[jgmcmull@iu.edu](mailto:jgmcmull@iu.edu?Subject=Quantitative%20Biodiversity%202021)<br>
 ​
-<p> Dr. Canan Karakoç<br>
+Dr. Canan Karakoç<br>
 073 Biology Building (office)<br>
 [canankarakoc@gmail.com](mailto:canankarakoc@gmail.com?Subject=Quantitative%20Biodiversity%202021)<br>
 ​
