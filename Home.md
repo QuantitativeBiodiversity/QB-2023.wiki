@@ -1,13 +1,7 @@
 Welcome to the QB-2023 wiki!
 
 # Quantitative Biodiversity (BIOL Z620)  <img style="float: right" src="https://raw.githubusercontent.com/QuantitativeBiodiversity/QuantitativeBiodiversity/master/images/QB_logo.png" width="25" height="25" title="Quantitative Biodiversity" />
-​
-<!--- After making changes you may need to recompile with "webhook" using the following link: http://documentup.com/jeromegn/documentup) 
-​
-DocumentUp page doesn't recompile from the README.md automatically, but going to the address: http://documentup.com/QuantitativeBiodiversity/QuantitativeBiodiversity/__recompile will update the page.
-​
--->
-​
+
 Biodiversity refers to the variation among life and extends from within populations to across species and entire ecosystems. Due to one of the most rapid rates of extinction  in Earth's history, the world is currently facing a biodiversity crisis. Consequently, it is imperative that we have an understanding of biodiversity and how to characterize and quantify it.
 ​
 [Student Portal](https://github.com/QuantitativeBiodiversity/QB-2021)<br>
