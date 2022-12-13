@@ -1,5 +1,3 @@
-Welcome to the QB-2023 wiki!
-
 # Quantitative Biodiversity (BIOL Z620)  <img style="float: right" src="https://raw.githubusercontent.com/QuantitativeBiodiversity/QuantitativeBiodiversity/master/images/QB_logo.png" width="25" height="25" title="Quantitative Biodiversity" />
 
 Biodiversity refers to the variation among life and extends from within populations to across species and entire ecosystems. Due to one of the most rapid rates of extinction  in Earth's history, the world is currently facing a biodiversity crisis. Consequently, it is imperative that we have an understanding of biodiversity and how to characterize and quantify it.
@@ -18,13 +16,14 @@ Dr. Jay T. Lennon<br>
 [lennonj@indiana.edu](mailto:lennonj@indiana.edu?Subject=Quantitative%20Biodiversity%202021)<br>
 ​
 ### Other Instructors
+<p> 
 Dr. John McMullen<br>
 073 Biology Building (office)<br>
-[jgmcmull@iu.edu](mailto:jgmcmull@iu.edu?Subject=Quantitative%20Biodiversity%202021)<br>
+[jgmcmull@iu.edu](mailto:jgmcmull@iu.edu?Subject=Quantitative%20Biodiversity%202021)<br> </p>
 ​
-Dr. Canan Karakoç<br>
+<p> Dr. Canan Karakoç<br>
 073 Biology Building (office)<br>
-[canankarakoc@gmail.com](mailto:canankarakoc@gmail.com?Subject=Quantitative%20Biodiversity%202021)<br>
+[canankarakoc@gmail.com](mailto:canankarakoc@gmail.com?Subject=Quantitative%20Biodiversity%202021)<br> </p>
 ​
 ### Class meetings
 9:30-12:00 Friday, room 030 in [Lindley Hall (LH)](tinyurl.com/4qpt7hok), March 17 - May 7, 2021
