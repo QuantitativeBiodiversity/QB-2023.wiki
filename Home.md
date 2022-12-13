@@ -8,7 +8,7 @@ Biodiversity refers to the variation among life and extends from within populati
 ​
 ### Course summary
 This course will introduce students to the concepts, patterns, metrics, and tools that are common to the study of biodiversity. Each class meeting will consist of a short lecture followed by computational exercises designed to analyze aspects of biodiversity using data from tree, bird, mammal, and microbial systems. Students will learn how to calculate diversity metrics, generate and quantify diversity relationships, visualize multivariate data, and test hypotheses with an array of statistical techniques. We will learn how to map traits to phylogenetic trees and make inferences about the phylogenetic structure of communities. Concepts related to taxonomic and phylogenetic diversity will be extended to understand spatial and temporal dynamics. Students will be introduced to modern statistical computing and graphics environments, as well as the version control tools Git and GitHub. The class will culminate with student-led team projects. 
-​
+
 ### Course Director
 Dr. Jay T. Lennon<br>
 261 Biology Building (office)<br>
@@ -16,15 +16,14 @@ Dr. Jay T. Lennon<br>
 [lennonj@indiana.edu](mailto:lennonj@indiana.edu?Subject=Quantitative%20Biodiversity%202021)<br>
 ​
 ### Other Instructors
-
-# Dr. John McMullen<br>
+Dr. John McMullen<br>
 073 Biology Building (office)<br>
 [jgmcmull@iu.edu](mailto:jgmcmull@iu.edu?Subject=Quantitative%20Biodiversity%202021)<br>
 ​
 Dr. Canan Karakoç<br>
 073 Biology Building (office)<br>
 [canankarakoc@gmail.com](mailto:canankarakoc@gmail.com?Subject=Quantitative%20Biodiversity%202021)<br>
-
+​
 ​
 ### Class meetings
 9:30-12:00 Friday, room 030 in [Lindley Hall (LH)](tinyurl.com/4qpt7hok), March 17 - May 7, 2021
